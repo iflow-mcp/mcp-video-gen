@@ -1,9 +1,12 @@
 {
-  "name": "runwayml-mcp-server",
+  "name": "@iflow-mcp/mcp-video-gen",
   "version": "1.0.0",
   "description": "",
   "type": "module",
   "main": "build/server-index.js",
+  "bin": {
+    "mcp-video-gen": "build/server-index.js"
+  },
   "scripts": {
     "build": "tsc",
     "start": "node build/server-index.js",
